@@ -1,0 +1,13 @@
+.container{
+    width: 16%;
+    min-height: 100vh;
+    background-color: #fff;
+    box-shadow: 1px 1px 1px rgba(136, 136, 136, 0.3);
+}
+
+
+.logo{
+    padding-left: 40px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
